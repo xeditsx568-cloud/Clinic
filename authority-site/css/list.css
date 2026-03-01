@@ -1,0 +1,5 @@
+.card-list .card { margin-bottom: var(--space-lg); }
+.card-list .card h2 { margin-top: 0; }
+.card-list .card h2 a { color: inherit; }
+.card-list .card h2 a:hover { color: var(--color-primary); }
+.card-list time { font-size: 0.9rem; color: var(--color-text-muted); display: block; margin-bottom: var(--space-sm); }

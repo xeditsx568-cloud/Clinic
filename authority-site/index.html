@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Author and healthcare thought leader. Educational resources on technology in cardiovascular care.">
+  <title>Home – [Author Name] | Cardiovascular Technology & Education</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">[Author Name]</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Technology in Cardiovascular Care</h1>
+        <p class="hero-lead">Evidence-based education and thought leadership for clinicians and healthcare leaders.</p>
+        <a href="book.html" class="btn btn-primary">Learn about the book</a>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <h2>Educational resources</h2>
+        <p>Expand your understanding with articles, guides, and a resource library built for medical professionals and interested readers.</p>
+        <div class="card-grid">
+          <div class="card">
+            <h3><a href="book.html">The book</a></h3>
+            <p>Available on Amazon and direct. Focused on technology in the cardiovascular space.</p>
+          </div>
+          <div class="card">
+            <h3><a href="blog.html">Blog & articles</a></h3>
+            <p>Ongoing commentary and educational content.</p>
+          </div>
+          <div class="card">
+            <h3><a href="resources.html">Resource library</a></h3>
+            <p>Curated references and materials.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section content-section--alt">
+      <div class="container">
+        <h2>Stay informed</h2>
+        <p>Subscribe for updates and new content. No spam; you can unsubscribe at any time.</p>
+        <form class="email-capture" action="#" method="post" aria-label="Email signup">
+          <label for="email-home" class="sr-only">Email address</label>
+          <input type="email" id="email-home" name="email" placeholder="Your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="small">Integrate with Mailchimp or your preferred provider for list management.</p>
+      </div>
+    </section>
+
+    <section class="content-section cta-section">
+      <div class="container">
+        <p>For media or physician inquiries, or to get in touch about speaking and partnerships.</p>
+        <a href="contact.html" class="btn btn-primary">Contact</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="../clinic-site/index.html">Visit our clinics (Florida & North Carolina)</a></p>
+      <p>&copy; <span id="year"></span> [Author Name]. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

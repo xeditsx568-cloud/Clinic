@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book on technology in cardiovascular care. Available on Amazon and direct purchase.">
+  <title>Book – [Author Name] | Technology in Cardiovascular Care</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">[Author Name]</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="book-layout">
+        <div class="book-cover">
+          <div class="cover-placeholder">Book cover image</div>
+        </div>
+        <div class="book-details">
+          <h1>[Book Title]</h1>
+          <p class="lead">Subtitle or one-line description of the book’s focus on technology in the cardiovascular space.</p>
+          <p>Summary paragraph: what readers will learn, who it’s for (clinicians, administrators, students), and why it matters. Keep tone educational and credible.</p>
+          <div class="book-actions">
+            <a href="https://www.amazon.com/your-book-link" class="btn btn-primary" target="_blank" rel="noopener">Buy on Amazon</a>
+            <a href="contact.html" class="btn btn-secondary">Inquire about direct purchase</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="../clinic-site/index.html">Visit our clinics (Florida & North Carolina)</a></p>
+      <p>&copy; <span id="year"></span> [Author Name]. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

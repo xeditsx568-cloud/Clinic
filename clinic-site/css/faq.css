@@ -1,0 +1,4 @@
+.faq-list { margin: var(--space-lg) 0; }
+.faq-list dt { font-weight: 600; margin-top: var(--space-lg); }
+.faq-list dt:first-child { margin-top: 0; }
+.faq-list dd { margin-left: 0; margin-bottom: var(--space-sm); color: var(--color-text-muted); }

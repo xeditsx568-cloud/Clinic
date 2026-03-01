@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Articles and updates on cardiovascular technology and healthcare.">
+  <title>Blog – [Author Name]</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/page.css">
+  <link rel="stylesheet" href="css/list.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">[Author Name]</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <h1>Blog & articles</h1>
+      <p class="page-intro">Educational content and commentary on technology in cardiovascular care.</p>
+      <div class="card-list">
+        <article class="card">
+          <h2><a href="#">Article title example</a></h2>
+          <time datetime="2025-02-01">February 1, 2025</time>
+          <p>Short excerpt. Add full posts via CMS or static pages when you move to WordPress/Webflow.</p>
+        </article>
+        <article class="card">
+          <h2><a href="#">Another post title</a></h2>
+          <time datetime="2025-01-15">January 15, 2025</time>
+          <p>Brief summary. Structure supports SEO and long-term growth.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="../clinic-site/index.html">Visit our clinics (Florida & North Carolina)</a></p>
+      <p>&copy; <span id="year"></span> [Author Name]. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
